@@ -67,7 +67,7 @@ export default function Navbar() {
           </Link>
         </div>
 
-        {/* Hamburger */}
+       
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           className="flex items-center justify-center rounded-lg p-2 text-gray-500 transition-colors hover:bg-gray-100 md:hidden dark:hover:bg-gray-800"

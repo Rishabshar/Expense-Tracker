@@ -5,28 +5,19 @@ const footerLinks = {
   Product: [
     { label: "Features", href: "/features" },
     { label: "Dashboard", href: "/dashboard" },
-    { label: "AI Generator", href: "/ai-generator", badge: "New" },
     { label: "Analytics", href: "/analytics" },
     { label: "Pricing", href: "/pricing" },
   ],
-  Platform: [
-    { label: "For Owners", href: "/owners" },
-    { label: "For Admins", href: "/admins" },
-    { label: "For Teachers", href: "/teachers" },
-    { label: "For Students", href: "/students" },
-    { label: "API Docs", href: "/docs" },
-  ],
+  
   Company: [
     { label: "About", href: "/about" },
     { label: "Blog", href: "/blog" },
-    { label: "Careers", href: "/careers" },
     { label: "Contact", href: "/contact" },
     { label: "Status", href: "/status" },
   ],
 };
 
 const socials = [
-  { icon: "𝕏", href: "https://twitter.com", label: "Twitter" },
   { icon: "GH", href: "https://github.com", label: "GitHub" },
   { icon: "in", href: "https://linkedin.com", label: "LinkedIn" },
 ];
@@ -62,10 +53,10 @@ export default function Footer() {
             <div className="w-8 h-8 bg-[#534AB7] rounded-lg flex items-center justify-center">
               <span className="text-white text-sm font-bold">E</span>
             </div>
-            <span className="font-serif text-lg text-[#f0eeff]">EduEval</span>
+            <span className="font-serif text-lg text-[#f0eeff]">Expense Tracker</span>
           </Link>
           <p className="text-[13px] text-[#5F5E5A] leading-relaxed font-light max-w-[220px] mb-5">
-            AI-powered educational management ecosystem redefining academic evaluation through intelligence and analytics.
+          Expense Tracker provides a customizable overview of your income, expenses, and budgets on a single screen. Our intuitive reports and charts make it easy to understand your spending habits and identify areas for improvement.
           </p>
           <div className="flex gap-2">
             {socials.map((s) => (
